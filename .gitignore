@@ -1,0 +1,27 @@
+
+# Java / Spring Boot
+target/
+build/
+.gradle/
+*.class
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+coverage/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
